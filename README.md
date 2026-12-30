@@ -1,13 +1,13 @@
 # web-layers — Frontend Portfolio
 
-[![HTML](https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS-3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/ru/docs/Web/JavaScript)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![HTML](https://img.shields.io/badge/HTML-5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/HTML)
+[![CSS](https://img.shields.io/badge/CSS-3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/ru/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/ru/docs/Web/JavaScript)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 <div align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=web-layers&show_icons=true&theme=radical&hide_title=true&count_private=true&include_all_commits=true&disable_animations=true&v=9" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=web-layers&layout=compact&theme=radical&hide_title=true&count_private=true&exclude_repo=drop-platform,calc-api,EgorGo-dev,lyceum&langs_count=4&hide=go,sql,makefile,dockerfile,powershell,shell,batchfile,markdown&disable_animations=true&v=9" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=web-layers&layout=compact&theme=radical&hide_title=true&count_private=true&langs_count=6&hide=go,sql,makefile,dockerfile,powershell,shell,batchfile,markdown&disable_animations=true&v=11" alt="Top Languages" />
 </div>
 
 <br>
