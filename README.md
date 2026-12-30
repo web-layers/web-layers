@@ -6,8 +6,8 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=web-layers&show_icons=true&theme=radical&hide_title=true&count_private=true&include_all_commits=true&disable_animations=true&v=9" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=web-layers&layout=compact&theme=radical&hide_title=true&count_private=true&langs_count=6&hide=go,sql,makefile,dockerfile,powershell,shell,batchfile,markdown&disable_animations=true&v=11" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=web-layers&show_icons=true&theme=radical&hide_title=true&count_private=true&include_all_commits=true&disable_animations=true&v=10" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=web-layers&layout=compact&theme=radical&hide_title=true&count_private=true&exclude_repo=EgorGo-dev,drop-platform,calc-api&langs_count=4&hide=go,sql,makefile,dockerfile,powershell,shell,batchfile,markdown&disable_animations=true&v=13" alt="Top Languages" />
 </div>
 
 <br>
