@@ -73,7 +73,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="./certificate/certificate%208.png" width="300" alt="Сертификат — JavaScript: шаг за шагом">
+      <img src="./certificate/certificate 8.png" width="300" alt="Сертификат — JavaScript: шаг за шагом">
       <br><b>Егор Геннадьевич Гордеев</b>
       <br>self-paced курс · Яндекс Лицей
       <br>№ 2629385779 от 28.12.2026
@@ -86,7 +86,7 @@
 <details>
 <summary><b>Прошлые достижения</b> (нажмите, чтобы развернуть)</summary>
 
-### Веб-разработка на Go
+**Успешно завершённые специализации:**
 
 <div align="center">
 
@@ -96,24 +96,25 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="./certificate/certificate%207.png" width="300" alt="Сертификат с отличием — Веб-разработка на Go">
+      <img src="./certificate/certificate 7.png" width="300" alt="Сертификат с отличием — Веб-разработка на Go">
       <br><b>Егор Геннадьевич Гордеев</b>
-      <br>Специализация «Веб-разработка на Go» · Яндекс Лицей
-      <br>с отличием
-      <br>№ 2613385779
+      <br><b>Веб-разработка на Go</b> · Яндекс Лицей
+      <br>🏆 <b>с отличием</b>
     </td>
   </tr>
 </table>
 
 </div>
 
-### Курсы
+---
+
+**Успешно завершенные курсы:**
 
 | Go-1 | Go-2 | Go-3 |
 |---------|---------|---------|
-| <img src="./certificate/certificate.jpg" width="300" alt="Сертификат Go-1"> <br> **Егор Геннадьевич Гордеев** <br> Go-1: шаг за шагом <br> № 2622385779 от 10.07.2026 | <img src="./certificate/certificate%202.jpg" width="300" alt="Сертификат Go-2"> <br> **Егор Геннадьевич Гордеев** <br> Go-2: шаг за шагом <br> № 2625385779 от 26.07.2026 | <img src="./certificate/certificate%203.jpg" width="300" alt="Сертификат Go-3"> <br> **Егор Геннадьевич Гордеев** <br> Go-3: шаг за шагом <br> № 2626385779 от 29.07.2026 |
-| **SQL** | **Математическое мышление** | **PostgreSQL** |
-| <img src="./certificate/certificate%204.jpg" width="300" alt="Сертификат SQL"> <br> **Егор Геннадьевич Гордеев** <br> SQL: шаг за шагом <br> № 2628385779 от 15.08.2026 | <img src="./certificate/certificate%205.jpg" width="300" alt="Сертификат Математическое мышление"> <br> **Егор Геннадьевич Гордеев** <br> Математическое мышление для программистов <br> № 2633385779 от 24.08.2026 | <img src="./certificate/certificate%206.jpg" width="300" alt="Сертификат PostgreSQL"> <br> **Егор Геннадьевич Гордеев** <br> Погружение в PostgreSQL · Selectel <br> август 2026 |
+| <img src="./certificate/certificate.jpg" width="300" alt="Сертификат Go-1"> <br> **Егор Геннадьевич Гордеев** <br> self-paced курс | <img src="./certificate/certificate 2.jpg" width="300" alt="Сертификат Go-2"> <br> **Егор Геннадьевич Гордеев** <br> self-paced курс | <img src="./certificate/certificate 3.jpg" width="300" alt="Сертификат Go-3"> <br> **Егор Геннадьевич Гордеев** <br> self-paced курс |
+| <div align="center">**SQL**</div> | <div align="center">**Мат. мышление**</div> | <div align="center">**PostgreSQL**</div> |
+| <img src="./certificate/certificate 4.jpg" width="300" alt="Сертификат SQL"> <br> **Егор Геннадьевич Гордеев** <br> self-paced курс | <img src="./certificate/certificate 5.jpg" width="300" alt="Сертификат Мат. мышление"> <br> **Егор Геннадьевич Гордеев** <br> self-paced курс | <img src="./certificate/certificate 6.jpg" width="300" alt="Сертификат PostgreSQL"> <br> **Егор Геннадьевич Гордеев** <br> self-paced курс |
 
 </details>
 
