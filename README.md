@@ -65,15 +65,15 @@
 
 | № | Тема | Условие | Решение |
 |---|------|---------|---------|
-| &nbsp;1 | Массивы | [условие](./work/task1/task1.md) | [JS-решение](./work/task1/task1.js) |
-| &nbsp;2 | Копирование | [условие](./work/task2/task2.md) | [JS-решение](./work/task2/task2.js) |
-| &nbsp;3 | Даты | [условие](./work/task3/task3.md) | [JS-решение](./work/task3/task3.js) |
-| &nbsp;4 | Коллбэки | [условие](./work/task4/task4.md) | [JS-решение](./work/task4/task4.js) |
-| &nbsp;5 | Объекты | [условие](./work/task5/task5.md) | [JS-решение](./work/task5/task5.js) |
-| &nbsp;6 | Даты | [условие](./work/task6/task6.md) | [JS-решение](./work/task6/task6.js) |
-| &nbsp;7 | Даты | [условие](./work/task7/task7.md) | [JS-решение](./work/task7/task7.js) |
-| &nbsp;8 | Строки | [условие](./work/task8/task8.md) | [JS-решение](./work/task8/task8.js) |
-| &nbsp;9 | Функции | [условие](./work/task9/task9.md) | [JS-решение](./work/task9/task9.js) |
+| &nbsp;&nbsp;1 | Массивы | [условие](./work/task1/task1.md) | [JS-решение](./work/task1/task1.js) |
+| &nbsp;&nbsp;2 | Копирование | [условие](./work/task2/task2.md) | [JS-решение](./work/task2/task2.js) |
+| &nbsp;&nbsp;3 | Даты | [условие](./work/task3/task3.md) | [JS-решение](./work/task3/task3.js) |
+| &nbsp;&nbsp;4 | Коллбэки | [условие](./work/task4/task4.md) | [JS-решение](./work/task4/task4.js) |
+| &nbsp;&nbsp;5 | Объекты | [условие](./work/task5/task5.md) | [JS-решение](./work/task5/task5.js) |
+| &nbsp;&nbsp;6 | Даты | [условие](./work/task6/task6.md) | [JS-решение](./work/task6/task6.js) |
+| &nbsp;&nbsp;7 | Даты | [условие](./work/task7/task7.md) | [JS-решение](./work/task7/task7.js) |
+| &nbsp;&nbsp;8 | Строки | [условие](./work/task8/task8.md) | [JS-решение](./work/task8/task8.js) |
+| &nbsp;&nbsp;9 | Функции | [условие](./work/task9/task9.md) | [JS-решение](./work/task9/task9.js) |
 | 10 | Циклы | [условие](./work/task10/task10.md) | [JS-решение](./work/task10/task10.js) |
 | 11 | Замыкания | [условие](./work/task11/task11.md) | [JS-решение](./work/task11/task11.js) |
 | 12 | Методы | [условие](./work/task12/task12.md) | [JS-решение](./work/task12/task12.js) |
